@@ -1,4 +1,4 @@
-# SmartChat
+# ![SmartChat — What if AI asked the questions instead? One question at a time, SmartChat helps you clarify what you need.](docs/imagens/smartchat.en.png)
 
 **English** | [Português](README.pt-BR.md)
 
