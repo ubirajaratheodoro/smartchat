@@ -1,4 +1,4 @@
-# ![SmartChat — E se a IA fizesse as perguntas? Uma pergunta por vez, o SmartChat ajuda você a definir o que precisa.](docs/imagens/smartchat.pt-BR.png)
+# ![SmartChat — Ainda reformulando prompts para obter os resultados desejados? E se a IA fizesse as perguntas? Uma pergunta por vez, o SmartChat ajuda você a definir o que precisa.](docs/imagens/smartchat.pt-BR.png)
 
 [English](README.md) | **Português**
 
